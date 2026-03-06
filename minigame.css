@@ -1,0 +1,38 @@
+ body {
+      padding-top: 60px;
+      background-color: #0f0f0f;
+      color: white;
+      background: url(background.jpg);
+    }
+    .game-card img {
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .game-card:hover{
+        
+        transform: scale(1.03);
+    }
+    
+    .game-card{
+        background-color: #201414;
+        color: white;
+        box-shadow: 0 0 30px #00ffcc;
+        border-radius: 10px;
+        transition: transform 0.3s;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px 0;
+      background: #343a40;
+      color: white;
+      text-align: center;
+    }
+
+    .navbar {
+      background-color: #1a1a1a;
+      border-radius: 30px;
+      margin-top: 40px;
+      padding: 10px 20px 10px 15px ;
+      box-shadow: 0 0 30px #00ffcc;
+    }

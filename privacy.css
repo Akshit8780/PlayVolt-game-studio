@@ -1,0 +1,26 @@
+ body {
+      padding-top: 60px;
+      background-color: #0f0f0f;
+      color: white;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px 0;
+      background: #343a40;
+      color: white;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+    .policy-section {
+      margin-bottom: 30px;
+    }
+
+    .navbar {
+      background-color: #1a1a1a;
+      border-radius: 30px;
+      margin-top: 40px;
+      padding: 10px 20px 10px 15px ;
+      box-shadow: 0 0 30px #00ffcc;
+    }

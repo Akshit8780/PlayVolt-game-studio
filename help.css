@@ -1,0 +1,25 @@
+ body {
+      padding-top: 60px;
+      background-color: #0f0f0f;
+      color: white;
+    }
+    .help-section {
+      margin-bottom: 40px;
+      box-shadow: 2px 3px 2px 3px #00ffcc;
+      background-color: #201414;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px 0;
+      background: #343a40;
+      color: white;
+      text-align: center;
+    }
+
+    .navbar {
+      background-color: #1a1a1a;
+      border-radius: 30px;
+      margin-top: 40px;
+      padding: 10px 20px 10px 15px ;
+      box-shadow: 0 0 30px #00ffcc;
+    }

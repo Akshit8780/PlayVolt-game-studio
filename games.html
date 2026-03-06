@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games Store - PlayVoult</title>
+ 
+  <script type="text/javascript" src="jquery.js"></script>
+  <script type="text/javascript" src="games.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+  <style>
+    .game-card:hover{
+        transform: scale(1.03);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">PlayVoult</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+         <li class="nav-item"><a class="nav-link" href="register.html">Login</a></li>
+         <li class="nav-item"><a class="nav-link" href="profile.html">User Profile</a></li>
+         <li class="nav-item"><a class="nav-link active" href="games.html">Games</a></li>
+         <li class="nav-item"><a class="nav-link" href="cart.html">cart</a></li>
+         <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+         <li class="nav-item"><a class="nav-link" href="mngames.html">Mini Games</a></li>
+         <li class="nav-item"><a class="nav-link" href="help.html">Help Center</a></li>
+         <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+         <li class="nav-item"><a class="nav-link" href="privacy.html">Privacy Policy & Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Games Store -->
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Games Store</h2>
+    <div class="row">
+      
+    <div class="container py-5">
+      <h3 class="text-center md-4">Top 8 Open World Games</h3>
+      <p class="text-center md-4">Open-world games immerse players in vast, freely explorable environment where the journey is defined by player choice and discovery.</p>
+    </div>
+      <!-- Game 1 -->
+      <div class="col-md-3">
+        <div class="card game-card mb-4">
+          <img src="RDR 2.jpg" class="card-img-top" alt="RDR2">
+          <div class="card-body">
+            <h5 class="card-title">Red Dead Rademption 2</h5>
+            <p class="card-text">Action-Advanture,Western RPG</p>
+            <p><strong>$19.99</strong></p>
+            <a href="cart.html?gameid=1" class="btn btn-sm btn-primary">Add to Cart</a>
+            <a href="checkout.html?gameid=1" class="btn btn-sm btn-success">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 2 -->
+      <div class="col-md-3">
+        <div class="card game-card mb-4">
+          <img src="eldenring.jpg" class="card-img-top" alt="Elden Ring">
+          <div class="card-body">
+            <h5 class="card-title">Elden Ring</h5>
+            <p class="card-text">Action RPG, Fantasy.</p>
+            <p><strong>$14.99</strong></p>
+            <a href="cart.html?gameid=2" class="btn btn-sm btn-primary">Add to Cart</a>
+            <a href="checkout.html?gameid=2" class="btn btn-sm btn-success">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 3 -->
+      <div class="col-md-3">
+        <div class="card game-card mb-4">
+          <img src="whitcher3.jpg" class="card-img-top" alt="The Witcher 3:Wild Hunt">
+          <div class="card-body">
+            <h5 class="card-title">The Witcher 3:Wild Hunt</h5>
+            <p class="card-text">Action RPG,Dark FAntasy.</p>
+            <p><strong>$24.99</strong></p>
+            <a href="cart.html?gameid=3" class="btn btn-sm btn-primary">Add to Cart</a>
+            <a href="checkout.html?gameid=3" class="btn btn-sm btn-success">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 4 -->
+      <div class="col-md-3">
+        <div class="card game-card mb-4">
+          <img src="cyberpunk.jpg" class="card-img-top" alt="Cyberpunk 2077">
+          <div class="card-body">
+            <h5 class="card-title">Cyberpunk 2077</h5>
+            <p class="card-text">ci-Fi (Ultimate Edition).</p>
+            <p><strong>$17.99</strong></p>
+            <a href="cart.html?gameid=4" class="btn btn-sm btn-primary">Add to Cart</a>
+            <a href="checkout.html?gameid=4" class="btn btn-sm btn-success">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <!-- Repeat 28 time-->
+      
+    </div>
+  </div>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+  <div class="container">
+    <div class="row">
+      
+      <!-- About -->
+      <div class="col-md-4">
+        <h5>PlayVoult Game studio</h5>
+        <p>Level up your play.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <a href="#"><p>Email: support@playvoult.com</p></a>
+        <div>
+          <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i>Facebook</a>
+          <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i>Twitter</a>
+          <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i>Instagram</a>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <h5>Social Media</h5>
+        <div>
+          <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i>Facebook</a>
+          <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i>Twitter</a>
+          <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i>Instagram</a>
+        </div>
+      </div>
+      
+    </div>
+    <hr class="border-light">
+    <div class="text-center">
+      <p class="mb-0">© 2025 PlayVoult Game studio. All Rights Reserved.</p>
+    </div>
+  </div>
+
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

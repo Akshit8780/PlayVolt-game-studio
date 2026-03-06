@@ -1,0 +1,27 @@
+body {
+      padding-top: 60px;
+      background-color: #0f0f0f;
+      color: white;
+    }
+    .team-member img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 0 10px;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px 0;
+      background: #343a40;
+      color: white;
+      text-align: center;
+    }
+
+    .navbar {
+      background-color: #1a1a1a;
+      border-radius: 30px;
+      margin-top: 40px;
+      padding: 10px 20px 10px 15px ;
+      box-shadow: 0 0 30px #00ffcc;
+    }
